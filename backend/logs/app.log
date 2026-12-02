@@ -1,0 +1,72 @@
+{"timestamp":"2026-12-02T09:02:13.229Z","level":"INFO","module":"Database","message":"SQLite initialized at C:\\Users\\admin\\OneDrive\\Documents\\Sale trọ - CTV\\Tools\\backend\\data\\e2e-test.db"}
+{"timestamp":"2026-12-02T09:02:16.248Z","level":"INFO","module":"Server","message":"RoomPost AI Backend listening on http://localhost:4123"}
+{"timestamp":"2026-12-02T09:02:45.309Z","level":"INFO","module":"Database","message":"SQLite initialized at C:\\Users\\admin\\OneDrive\\Documents\\Sale trọ - CTV\\Tools\\backend\\data\\roompost.db"}
+{"timestamp":"2026-12-02T09:03:03.851Z","level":"INFO","module":"Database","message":"SQLite initialized at C:\\Users\\admin\\OneDrive\\Documents\\Sale trọ - CTV\\Tools\\backend\\data\\e2e-test.db"}
+{"timestamp":"2026-12-02T09:03:05.483Z","level":"INFO","module":"Server","message":"RoomPost AI Backend listening on http://localhost:4123"}
+{"timestamp":"2026-12-02T09:06:19.080Z","level":"INFO","module":"Database","message":"SQLite initialized at C:\\Users\\admin\\OneDrive\\Documents\\Sale trọ - CTV\\Tools\\backend\\data\\e2e-test.db"}
+{"timestamp":"2026-12-02T09:06:20.652Z","level":"INFO","module":"Server","message":"RoomPost AI Backend listening on http://localhost:4123"}
+{"timestamp":"2026-12-02T09:06:20.929Z","level":"INFO","module":"Images","message":"Created image folder","meta":{"id":"35ad4f9c-7ebc-4ac9-b562-258719c4f43b","name":"Studio Q7 Test","room_code":"P301"}}
+{"timestamp":"2026-12-02T09:06:20.976Z","level":"INFO","module":"Images","message":"Uploaded 3 images to folder 35ad4f9c-7ebc-4ac9-b562-258719c4f43b"}
+{"timestamp":"2026-12-02T09:06:21.021Z","level":"INFO","module":"Contents","message":"Created content template","meta":{"id":"a49f8dcf-1103-4c77-9007-9f76dc60cf01","title":"Studio Q7 5tr5"}}
+{"timestamp":"2026-12-02T09:06:21.040Z","level":"INFO","module":"Contents","message":"Imported 2 contents from .txt"}
+{"timestamp":"2026-12-02T09:06:21.063Z","level":"INFO","module":"Contents","message":"Imported 2 contents from .csv"}
+{"timestamp":"2026-12-02T09:06:21.077Z","level":"INFO","module":"Groups","message":"Bulk import: added=2, duplicates=1, invalid=1"}
+{"timestamp":"2026-12-02T09:06:21.100Z","level":"INFO","module":"Campaigns","message":"Created campaign \"Chiến dịch kiểm thử Q7\" with 2 targets","meta":{"campaignId":"4f7b1e95-e531-4c7e-a4c7-af1cb778d56f","mode":"meta_api","duplicateGroupsRemoved":1}}
+{"timestamp":"2026-12-02T09:06:21.110Z","level":"INFO","module":"PostingQueue","message":"Started/resumed campaign 4f7b1e95-e531-4c7e-a4c7-af1cb778d56f"}
+{"timestamp":"2026-12-02T09:06:24.662Z","level":"INFO","module":"PostingQueue","message":"Started/resumed campaign 4f7b1e95-e531-4c7e-a4c7-af1cb778d56f"}
+{"timestamp":"2026-12-02T09:06:24.666Z","level":"INFO","module":"PostingQueue","message":"Item 5a27b5b3-31fd-4b9f-a609-29209aac9660 ready for assisted-manual posting","meta":{"campaignId":"4f7b1e95-e531-4c7e-a4c7-af1cb778d56f","target":"Phòng trọ Quận 7"}}
+{"timestamp":"2026-12-02T09:06:24.669Z","level":"INFO","module":"PostingQueue","message":"Retrying 2 failed items in campaign 4f7b1e95-e531-4c7e-a4c7-af1cb778d56f"}
+{"timestamp":"2026-12-02T09:06:24.684Z","level":"INFO","module":"PostingQueue","message":"User confirmed item 5a27b5b3-31fd-4b9f-a609-29209aac9660 as success","meta":{"campaignId":"4f7b1e95-e531-4c7e-a4c7-af1cb778d56f","target":"Phòng trọ Quận 7","postUrl":"https://www.facebook.com/groups/phongtroq7test/posts/999999"}}
+{"timestamp":"2026-12-02T09:06:24.688Z","level":"INFO","module":"PostingQueue","message":"Item ee4ef916-9507-483d-9fdd-f2a6a7fa65fb ready for assisted-manual posting","meta":{"campaignId":"4f7b1e95-e531-4c7e-a4c7-af1cb778d56f","target":"Nhóm Facebook (phongtrobinhthanhtest)"}}
+{"timestamp":"2026-12-02T09:06:24.704Z","level":"INFO","module":"PostingQueue","message":"User confirmed item ee4ef916-9507-483d-9fdd-f2a6a7fa65fb as pending_approval","meta":{"campaignId":"4f7b1e95-e531-4c7e-a4c7-af1cb778d56f","target":"Nhóm Facebook (phongtrobinhthanhtest)","postUrl":""}}
+{"timestamp":"2026-12-02T09:06:24.723Z","level":"INFO","module":"Settings","message":"Updated application & encrypted Meta settings"}
+{"timestamp":"2026-12-02T09:06:25.716Z","level":"WARN","module":"FacebookService","message":"Meta /me check failed","meta":{"code":190,"msg":"Invalid OAuth access token - Cannot parse access token"}}
+{"timestamp":"2026-12-02T09:06:27.050Z","level":"INFO","module":"Database","message":"SQLite initialized at C:\\Users\\admin\\OneDrive\\Documents\\Sale trọ - CTV\\Tools\\backend\\data\\e2e-test.db"}
+{"timestamp":"2026-12-02T09:06:28.641Z","level":"INFO","module":"Server","message":"RoomPost AI Backend listening on http://localhost:4123"}
+{"timestamp":"2026-12-02T09:10:26.143Z","level":"INFO","module":"Database","message":"SQLite initialized at C:\\Users\\admin\\OneDrive\\Documents\\Sale trọ - CTV\\Tools\\backend\\data\\roompost.db"}
+{"timestamp":"2026-12-02T09:10:28.405Z","level":"INFO","module":"Server","message":"RoomPost AI Backend listening on http://localhost:4000"}
+{"timestamp":"2026-12-02T09:10:49.501Z","level":"ERROR","module":"Contents","message":"Failed to list contents","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T09:10:50.571Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T09:10:51.419Z","level":"ERROR","module":"Contents","message":"Failed to list contents","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T09:10:51.429Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T09:11:53.395Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T09:12:49.790Z","level":"INFO","module":"Groups","message":"Bulk import: added=1, duplicates=0, invalid=0"}
+{"timestamp":"2026-12-02T09:12:49.813Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T09:13:47.355Z","level":"INFO","module":"Groups","message":"Bulk import: added=0, duplicates=1, invalid=0"}
+{"timestamp":"2026-12-02T09:13:47.403Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T09:13:58.859Z","level":"ERROR","module":"Contents","message":"Failed to list contents","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T09:14:05.341Z","level":"ERROR","module":"Contents","message":"Failed to list contents","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T09:14:05.350Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T09:14:19.424Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T09:15:16.548Z","level":"INFO","module":"Groups","message":"Added group","meta":{"id":"b67fca0c-4ae4-49f4-b127-441fe96a3579","url":"https://www.facebook.com/groups/1645011726786045"}}
+{"timestamp":"2026-12-02T09:15:16.579Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:26:17.085Z","level":"ERROR","module":"Contents","message":"Failed to list contents","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:26:18.261Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:27:56.390Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:27:56.958Z","level":"ERROR","module":"Contents","message":"Failed to list contents","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:27:58.360Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:28:34.462Z","level":"ERROR","module":"Contents","message":"Failed to list contents","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:28:34.502Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:28:42.693Z","level":"ERROR","module":"Contents","message":"Failed to list contents","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:29:00.714Z","level":"ERROR","module":"Contents","message":"Failed to list contents","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:30:15.231Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:30:57.790Z","level":"ERROR","module":"Contents","message":"Failed to list contents","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:31:08.749Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:31:08.780Z","level":"ERROR","module":"Contents","message":"Failed to list contents","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:31:14.554Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:32:23.036Z","level":"INFO","module":"Groups","message":"Added group","meta":{"id":"c39c853c-e55a-45c4-9bf2-bead72378336","url":"https://www.facebook.com/groups/q12.phongtro.club"}}
+{"timestamp":"2026-12-02T12:32:23.164Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:32:33.989Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:32:42.211Z","level":"ERROR","module":"Contents","message":"Failed to list contents","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:34:27.142Z","level":"INFO","module":"Images","message":"Created image folder","meta":{"id":"6a8ecf07-e877-4f3a-b7b6-a8c6c55f56ef","name":"Khai Trương Dãy Trệt","room_code":"P001"}}
+{"timestamp":"2026-12-02T12:35:56.944Z","level":"INFO","module":"Images","message":"Uploaded 3 images to folder 6a8ecf07-e877-4f3a-b7b6-a8c6c55f56ef"}
+{"timestamp":"2026-12-02T12:36:20.859Z","level":"ERROR","module":"Contents","message":"Failed to list contents","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:36:22.905Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:36:26.418Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:36:26.422Z","level":"ERROR","module":"Contents","message":"Failed to list contents","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:36:44.629Z","level":"ERROR","module":"Contents","message":"Failed to list contents","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:38:07.146Z","level":"INFO","module":"Contents","message":"Created content template","meta":{"id":"0f868a23-12f0-4cf6-aec5-71fccc1e88d8","title":"Phòng trọ Mỹ Tây"}}
+{"timestamp":"2026-12-02T12:38:07.184Z","level":"ERROR","module":"Contents","message":"Failed to list contents","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:38:13.559Z","level":"ERROR","module":"Contents","message":"Failed to list contents","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:38:13.584Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
+{"timestamp":"2026-12-02T12:38:23.950Z","level":"ERROR","module":"Groups","message":"Failed to list groups","meta":{"error":"no such column: \"\" - should this be a string literal in single-quotes?"}}
